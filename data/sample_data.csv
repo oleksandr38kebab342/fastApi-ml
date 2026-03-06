@@ -1,0 +1,51 @@
+task_description,priority
+"Fix critical login bug causing users to lose sessions",high
+"Update footer copyright year",low
+"Server crashes under heavy load — investigate and fix",high
+"Change button color on settings page",low
+"Implement payment gateway integration",high
+"Add tooltip to info icon",low
+"Fix SQL injection vulnerability in search endpoint",high
+"Refactor CSS class names for consistency",low
+"Database migration failing in production",high
+"Update README with new badge",low
+"Implement two-factor authentication",high
+"Fix typo in about page",low
+"Critical memory leak in background worker",high
+"Add hover effect to navigation links",low
+"Resolve data corruption issue in export module",high
+"Translate placeholder text to French",low
+"API returns 500 on concurrent requests — fix race condition",high
+"Improve alt text on decorative images",low
+"Implement role-based access control",high
+"Reorganize folder structure for assets",low
+"Fix broken OAuth flow for Google login",high
+"Add loading spinner to dashboard",low
+"Patch XSS vulnerability in comments section",high
+"Adjust line-height in blog post template",low
+"Implement real-time notifications via WebSocket",high
+"Rename internal variable for clarity",low
+"Ensure GDPR compliance for data export",high
+"Update placeholder image on landing page",low
+"Fix payment double-charge bug",high
+"Align checkbox labels on registration form",low
+"Implement automated backup for database",high
+"Remove unused CSS file",low
+"Resolve timeout errors on report generation",high
+"Change default sorting order on product list",low
+"Implement rate limiting on public API",high
+"Add favicon to admin panel",low
+"Fix privilege escalation vulnerability",high
+"Update third-party library attribution page",low
+"Emergency hotfix: users cannot reset passwords",high
+"Improve spacing between footer links",low
+"Implement audit logging for admin actions",high
+"Fix minor alignment issue on mobile menu",low
+"Optimize slow database query for user search",high
+"Add aria-label to icon buttons",low
+"Implement SSO integration with corporate IdP",high
+"Rewrite tooltip component without jQuery",low
+"Fix crash when uploading files larger than 50MB",high
+"Update marketing banner on homepage",low
+"Implement end-to-end encryption for messages",high
+"Rename environment variable for consistency",low

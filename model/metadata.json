@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-03-06T14:20:36.377943+00:00",
+  "data_file": "data/sample_data.csv",
+  "train_size": 40,
+  "test_size": 10,
+  "test_split": 0.2,
+  "classes": [
+    "high",
+    "low"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "pipeline_steps": [
+    "tfidf",
+    "clf"
+  ]
+}
